@@ -4,9 +4,9 @@ import { Link } from "react-router";
 
 const Navbar = () => {
 
-    // const carts = useSelector((state) => state.carts);
+    const carts = useSelector((state) => state.carts);
     // const cartItemsNo = carts.reduce((total, product) => total + product.quantity, 0)
-    // console.log(cartItemsNo)
+
     return (
         <div className="bg-indigo-900 text-white">
             <div className="navbar max-w-7xl mx-auto">
